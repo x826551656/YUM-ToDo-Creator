@@ -1,0 +1,10 @@
+*.conf
+*.conf.*.tmp
+.env*
+.data/
+*.sqlite
+*.sqlite-*
+node_modules/
+dist/
+unpackage/
+.hbuilderx/
