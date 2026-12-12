@@ -1,0 +1,26 @@
+{
+    "name" : "YUMtodo",
+    "appid" : "",
+    "versionName" : "0.1.0",
+    "versionCode" : 100,
+    "transformPx" : false,
+    "app-plus" : {
+        "usingComponents" : true,
+        "safearea" : {
+            "bottom" : {
+                "offset" : "none"
+            }
+        },
+        "distribute" : {
+            "android" : {
+                "permissions" : [ "<uses-permission android:name=\"android.permission.INTERNET\"/>" ]
+            },
+            "ios" : {
+                "dSYMs" : false
+            }
+        }
+    },
+    "description" : "用于识别文本和截图向微软todo批量导入任务事项。",
+    "vueVersion" : "3",
+    "locale" : "zh-Hans"
+}
